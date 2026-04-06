@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 595.28 841.89">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+
+      .st1, .st2 {
+        fill: #206a73;
+      }
+
+      .st1, .st3 {
+        font-family: Avenir-Regular, Avenir;
+        font-size: 72px;
+      }
+
+      .st4 {
+        fill: #00a79d;
+      }
+
+      .st5 {
+        fill: #0c3640;
+      }
+
+      .st3 {
+        fill: #4a9ca6;
+      }
+    </style>
+  </defs>
+  <g id="New_Symbol">
+    <text class="st1" transform="translate(122.24 449.74)"><tspan x="0" y="0">LAUN</tspan></text>
+    <text class="st3" transform="translate(313.65 449.74)"><tspan x="0" y="0">TRACK</tspan></text>
+    <path class="st4" d="M74.2,390.84h0c2.86,0,5.18,2.32,5.18,5.18v10.78h-10.35v-10.78c0-2.86,2.32-5.18,5.18-5.18Z"/>
+    <ellipse class="st5" cx="102.06" cy="389.42" rx="3.33" ry="3.06"/>
+    <ellipse class="st2" cx="74.2" cy="428.27" rx="18.43" ry="17.03"/>
+    <ellipse class="st0" cx="74.2" cy="428.27" rx="15.36" ry="14.19"/>
+    <rect class="st2" x="71.93" y="416.73" width="3.83" height="11.53" rx="1.91" ry="1.91"/>
+    <path class="st2" d="M72.22,426.63h0c.69-.74,1.89-.83,2.7-.2l6.59,5.19c.8.63.9,1.75.22,2.49h0c-.69.74-1.89.83-2.7.2l-6.59-5.19c-.8-.63-.9-1.75-.22-2.49Z"/>
+    <rect class="st4" x="101.1" y="397.62" width="6.67" height="61.31"/>
+    <path class="st4" d="M51.92,382.97h43.85c6.62,0,12,5.38,12,12v.9H39.92v-.9c0-6.62,5.38-12,12-12Z"/>
+    <rect class="st2" x="39.92" y="397.62" width="7.38" height="61.31"/>
+    <rect class="st2" x="42.07" y="453.95" width="57.85" height="4.97"/>
+    <ellipse class="st0" cx="90.45" cy="389.42" rx="3.63" ry="3.33"/>
+    <ellipse class="st0" cx="99.91" cy="389.42" rx="3.63" ry="3.33"/>
+  </g>
+</svg>

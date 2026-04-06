@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+html {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1 {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: -1px; 
+}
+
+p {
+  font-family: 'Open Sans', sans-serif;
+  line-height: 1.6;
+}
+
+/* Your existing background styles */
+body {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --spacing-small: 0.5rem;
+  --spacing-medium: 1rem;
+  --spacing-large: 2rem;
+  --breakpoint-mobile: 768px;
+  --breakpoint-tablet: 1024px;
+}
+
+/* Mobile-first approach */
+.container {
+  padding: var(--spacing-small);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: var(--spacing-medium);
+  }
+}
